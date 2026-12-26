@@ -1,0 +1,26 @@
+name: Refresh activity cards
+
+on:
+  schedule:
+    - cron: "17 3 * * 1" # Mondays, 08:47 in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_cards.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit the cards if they changed
+        run: |
+          git diff --quiet -- assets && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh activity cards" -- assets
+          git push
