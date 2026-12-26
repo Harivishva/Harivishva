@@ -20,12 +20,14 @@ One question runs through most of what I build: what happens when a part of this
 
 The source of these four isn't public yet.
 
-| Project | What it is | Where it stands |
-|---|---|---|
-| **Codalume** | Reads an unfamiliar codebase without running it, maps its architecture, and shows what a change would affect. Each finding links to its evidence in the code. | v0.1 in development. Next.js, NestJS, PostgreSQL and a Python analysis worker. |
-| **Lectern** | Reminders, timetable, document scanner and focus timer for students, in an Android app with no internet permission. | Version 1.0 release candidate, in testing on a real phone. |
-| **Aura** | A voice-first Android assistant that plans the steps, asks before anything consequential, and says when it couldn't verify a result. | Early build. Automated tests pass; device testing is next. |
-| **NexGrade planner** | Builds clash-free VIT course timetables around your slot and faculty preferences. | Working locally with Supabase sign-in and row-level security. Not deployed. |
+- **Codalume** reads an unfamiliar codebase without running it, maps its architecture, and shows what a change would affect. Each finding links to its evidence in the code.<br>
+  <sub>v0.1 in development · Next.js, NestJS, PostgreSQL, Python</sub>
+- **Lectern** gives students reminders, a timetable, a document scanner and a focus timer, in an Android app with no internet permission.<br>
+  <sub>Version 1.0 release candidate, being tested on a real phone · Kotlin, Jetpack Compose, Room</sub>
+- **Aura** is a voice-first Android assistant that plans the steps, asks before anything consequential, and says when it couldn't verify a result.<br>
+  <sub>Early build, not yet tested on a device · Kotlin, Jetpack Compose, ML Kit</sub>
+- **NexGrade planner** builds clash-free VIT course timetables around your slot and faculty preferences.<br>
+  <sub>Working locally, not deployed · JavaScript, Supabase with row-level security</sub>
 
 ## Featured projects
 
