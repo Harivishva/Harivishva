@@ -52,7 +52,7 @@ The source of these four isn't public yet.
       <h3><a href="https://github.com/Harivishva/ResiliMesh">ResiliMesh</a></h3>
       <p>Flood and landslide sensors for places with no signal. Readings hop over LoRa from the river to a hillside relay to the rescue team, whose dashboard runs on the ESP32 itself.</p>
       <p><code>C++</code> <code>ESP32</code> <code>LoRa</code> <code>Arduino</code></p>
-      <p><b>Hackathon prototype:</b> three nodes, thresholds not field-tuned</p>
+      <p><b>Hackathon prototype:</b> three nodes, built at INNOHACK 2.0</p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Harivishva/Silent-SOS-Device"><img src="assets/card-silent-sos.svg" width="100%" alt="Short noise spikes are ignored; three real taps arm the alert"></a>
@@ -75,10 +75,16 @@ The source of these four isn't public yet.
       <h3><a href="https://github.com/Harivishva/BiLi-Fair">BiLi-Fair</a></h3>
       <p>A hood that would screen newborns for jaundice by reading skin colour at several wavelengths, designed to account for skin tone. The repository holds the CAD model and the controller schematic.</p>
       <p><code>KiCad</code> <code>SolidWorks</code> <code>ESP32</code></p>
-      <p><b>Design stage:</b> not built or clinically tested</p>
+      <p><b>Design stage:</b> no firmware or clinical testing yet</p>
     </td>
   </tr>
 </table>
+
+## Recognition
+
+- **5th place and ₹25,000**, The Next G.D. Naidu Challenge, for Silent SOS ([post](https://www.linkedin.com/feed/update/urn:li:activity:7483829493393149953/))
+- **Offline finalist**, Dexathon at Sathyabama Institute, for VisionPath-AI in a team of four ([post](https://www.linkedin.com/feed/update/urn:li:activity:7525600547966619648/))
+- **All India Rank 116**, Nexus AI Quiz Ignite 2026, with a score of 15 out of 15 ([post](https://www.linkedin.com/feed/update/urn:li:activity:7488153378246651904/))
 
 ## Tech stack
 
