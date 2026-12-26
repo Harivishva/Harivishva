@@ -1,88 +1,114 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hari Vishva, Software Engineering student at VIT Vellore. Full-stack web apps, AI tools that see and listen, ESP32 devices that work offline.">
+  <img src="assets/header.svg" width="100%" alt="Hari Vishva. I build software that keeps working when things go wrong: failure simulators, offline sensor networks, local-first Android apps, and rules that show their evidence.">
 </p>
 
 <p align="center">
-  <a href="https://hari-vishva-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-c5a078?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/hari-vishva-s/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://hari-vishva-portfolio.netlify.app/#contact"><img src="https://img.shields.io/badge/Contact_me-c9582a?style=for-the-badge" alt="Contact me"></a>
+  <a href="https://hari-vishva-portfolio.netlify.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/hari-vishva-s/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://hari-vishva-portfolio.netlify.app/#contact"><b>Contact</b></a>
 </p>
 
-## About me
+## About
 
-I'm a second-year Integrated M.Tech Software Engineering student at VIT Vellore, based in Tamil Nadu, India.
+I'm a second-year Integrated M.Tech Software Engineering student at VIT Vellore, in Tamil Nadu, India.
 
-I like problems where software has to deal with the real world: a patient describing symptoms, a river rising where there is no signal, or one broken package taking down a whole project.
+One question runs through most of what I build: what happens when a part of this fails? A package breaks, the network disappears, a camera sees nothing useful, an AI model is unavailable. Answering it has taken me from graph algorithms to LoRa radios, and most of my projects run offline or on your own device.
 
-**I'm open to internships and collaborations** in full-stack development, applied AI and IoT.
+**I'm open to internships and collaborations** in full-stack development, applied AI, Android and IoT.
+
+## Building now
+
+The source of these four isn't public yet.
+
+| Project | What it is | Where it stands |
+|---|---|---|
+| **Codalume** | Reads an unfamiliar codebase without running it, maps its architecture, and shows what a change would affect. Each finding links to its evidence in the code. | v0.1 in development. Next.js, NestJS, PostgreSQL and a Python analysis worker. |
+| **Lectern** | Reminders, timetable, document scanner and focus timer for students, in an Android app with no internet permission. | Version 1.0 release candidate, in testing on a real phone. |
+| **Aura** | A voice-first Android assistant that plans the steps, asks before anything consequential, and says when it couldn't verify a result. | Early build. Automated tests pass; device testing is next. |
+| **NexGrade planner** | Builds clash-free VIT course timetables around your slot and faculty preferences. | Working locally with Supabase sign-in and row-level security. Not deployed. |
 
 ## Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Harivishva/VisionPath-AI"><img src="assets/visionpath.webp" width="100%" alt="VisionPath-AI screenshot"></a>
-      <h3><a href="https://github.com/Harivishva/VisionPath-AI">VisionPath-AI</a></h3>
-      <p>Turns webcam and microphone input into a structured intake summary for emergency staff to review. Safety rules flag urgent symptoms and quote the exact evidence. A decision-support prototype, not a diagnostic device.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>MediaPipe</code> <code>Whisper</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Harivishva/DependenSee"><img src="assets/dependensee.webp" width="100%" alt="DependenSee screenshot"></a>
+      <a href="https://github.com/Harivishva/DependenSee"><img src="assets/card-dependensee.svg" width="100%" alt="A failed package called bytes affects body-parser, then express, then the app"></a>
       <h3><a href="https://github.com/Harivishva/DependenSee">DependenSee</a></h3>
-      <p>Maps a project's dependencies as an interactive graph, then simulates what breaks when a package fails. The graph algorithms are written from scratch, and vulnerability data comes from OSV.dev.</p>
+      <p>Fail any package in your dependency graph and watch the damage spread, hop by hop. The graph algorithms are written from scratch, and vulnerability data comes from OSV.dev.</p>
       <p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>SQLite</code> <code>Cytoscape.js</code></p>
-      <p><a href="https://dependensee.onrender.com/"><b>Live demo</b></a> (can take a minute to wake up)</p>
+      <p><b>Live:</b> <a href="https://dependensee.onrender.com/">open the demo</a> (takes up to a minute to wake)</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Harivishva/VisionPath-AI"><img src="assets/card-visionpath.svg" width="100%" alt="Camera and microphone input reach a safety rule that quotes its evidence and waits for staff review"></a>
+      <h3><a href="https://github.com/Harivishva/VisionPath-AI">VisionPath-AI</a></h3>
+      <p>Turns a webcam and microphone into a structured intake summary for emergency staff. Alerts come from plain rules that quote the patient's words, so no AI model can block or change one.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>MediaPipe</code> <code>Whisper</code></p>
+      <p><b>Prototype:</b> decision support, not a diagnostic device</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Harivishva/ResiliMesh"><img src="assets/resilimesh.svg" width="100%" alt="ResiliMesh: river and hillside sensor nodes relay readings over LoRa to a rescue team dashboard"></a>
+      <a href="https://github.com/Harivishva/ResiliMesh"><img src="assets/card-resilimesh.svg" width="100%" alt="Node A at the river sends over LoRa to node B on the hillside, which relays to node C at the rescue team"></a>
       <h3><a href="https://github.com/Harivishva/ResiliMesh">ResiliMesh</a></h3>
-      <p>Three sensor nodes that watch for flood and landslide risk where there is no internet. Readings hop over LoRa to a rescue dashboard hosted on the ESP32 itself.</p>
-      <p><code>ESP32</code> <code>LoRa</code> <code>C++</code> <code>Arduino</code></p>
+      <p>Flood and landslide sensors for places with no signal. Readings hop over LoRa from the river to a hillside relay to the rescue team, whose dashboard runs on the ESP32 itself.</p>
+      <p><code>C++</code> <code>ESP32</code> <code>LoRa</code> <code>Arduino</code></p>
+      <p><b>Hackathon prototype:</b> three nodes, thresholds not field-tuned</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Harivishva/Silent-SOS-Device"><img src="assets/silent-sos.svg" width="100%" alt="Silent SOS Device diagram"></a>
+      <a href="https://github.com/Harivishva/Silent-SOS-Device"><img src="assets/card-silent-sos.svg" width="100%" alt="Short noise spikes are ignored; three real taps arm the alert"></a>
       <h3><a href="https://github.com/Harivishva/Silent-SOS-Device">Silent SOS Device</a></h3>
-      <p>Three taps on a hidden sensor send your live GPS location to a paired phone, so you never have to take it out. The firmware tells real taps from electrical noise by how long each signal lasts.</p>
-      <p><code>ESP32</code> <code>C++</code> <code>GPS</code> <code>Bluetooth</code></p>
+      <p>Three taps on a hidden sensor send your GPS location to a paired phone over Bluetooth. The firmware tells a tap from electrical noise by how long the signal lasts.</p>
+      <p><code>C++</code> <code>ESP32</code> <code>GPS</code> <code>Bluetooth</code></p>
+      <p><b>Working prototype:</b> built for a competition</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Harivishva/NexGrade"><img src="assets/nexgrade.webp" width="100%" alt="NexGrade screenshot"></a>
+      <a href="https://github.com/Harivishva/NexGrade"><img src="assets/card-nexgrade.svg" width="100%" alt="Grades S and A with four credits each give a GPA of 9.50"></a>
       <h3><a href="https://github.com/Harivishva/NexGrade">NexGrade</a></h3>
-      <p>GPA and CGPA calculators with a target planner for VIT students. It works offline, needs no account, and never uploads your grades.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
-      <p><a href="https://nexgrade.netlify.app/"><b>Live site</b></a></p>
+      <p>GPA, CGPA and target calculators for VIT students. It installs like an app, works offline, needs no account and never uploads your grades.</p>
+      <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>Service worker</code></p>
+      <p><b>Live:</b> <a href="https://nexgrade.netlify.app/">nexgrade.netlify.app</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Also on my GitHub</h3>
-      <p><a href="https://github.com/Harivishva/BiLi-Fair"><b>BiLi-Fair</b></a><br>Hardware design files for a low-cost, offline newborn jaundice screening hood.</p>
-      <p><a href="https://github.com/Harivishva/Leetcode-Solutions"><b>LeetCode solutions</b></a><br>Problems solved in JavaScript, with the approach noted for each.</p>
-      <p><a href="https://github.com/Harivishva/Portfolio-Website"><b>Portfolio website</b></a><br>The source of my personal site, in plain HTML, CSS and JavaScript.</p>
+      <a href="https://github.com/Harivishva/BiLi-Fair"><img src="assets/card-bili-fair.svg" width="100%" alt="Section of the hood with four LED wavelengths and a spectral sensor"></a>
+      <h3><a href="https://github.com/Harivishva/BiLi-Fair">BiLi-Fair</a></h3>
+      <p>A hood that would screen newborns for jaundice by reading skin colour at several wavelengths, designed to account for skin tone. The repository holds the CAD model and the controller schematic.</p>
+      <p><code>KiCad</code> <code>SolidWorks</code> <code>ESP32</code></p>
+      <p><b>Design stage:</b> not built or clinically tested</p>
     </td>
   </tr>
 </table>
 
 ## Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,html,css,react,nextjs,tailwind,vite,fastapi,sqlite,opencv,arduino,git,github&perline=8" alt="Python, TypeScript, JavaScript, C++, HTML, CSS, React, Next.js, Tailwind CSS, Vite, FastAPI, SQLite, OpenCV, Arduino, Git, GitHub">
-</p>
+Everything here is used in a project above.
 
-**Also:** MediaPipe, Whisper, librosa, SQLAlchemy, WebSockets, Pytest, Playwright, ESP32, LoRa, Bluetooth and GPS modules
+| Area | What I use |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,ts,js,kotlin,cpp" height="32" alt=""><br>Python, TypeScript, JavaScript, Kotlin, C++ |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css" height="32" alt=""><br>React, Next.js, Tailwind CSS, Vite, HTML, CSS |
+| **Backend** | <img src="https://skillicons.dev/icons?i=fastapi,nestjs,nodejs" height="32" alt=""><br>FastAPI, NestJS, Node.js, WebSockets, SQLAlchemy |
+| **Android** | <img src="https://skillicons.dev/icons?i=androidstudio,gradle" height="32" alt=""><br>Jetpack Compose, Room, Hilt, WorkManager, CameraX |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,sqlite,supabase" height="32" alt=""><br>PostgreSQL, SQLite, Supabase |
+| **AI and vision** | <img src="https://skillicons.dev/icons?i=opencv" height="32" alt=""><br>OpenCV, MediaPipe, Whisper, librosa, ML Kit |
+| **Hardware** | <img src="https://skillicons.dev/icons?i=arduino" height="32" alt=""><br>ESP32, Arduino, LoRa, GPS, KiCad |
+| **Testing and delivery** | <img src="https://skillicons.dev/icons?i=git,docker,netlify" height="32" alt=""><br>Pytest, Playwright, Vitest, Git, Docker, Render, Netlify |
+
+## How I work
+
+- **Plan for the failure first.** If the network, the sensor or the model is missing, the rest should still work and say what is missing.
+- **Show the evidence.** A result should point to where it came from. If something wasn't measured, the software says so and doesn't guess.
+- **Keep data close.** If a feature can run on the device, it does.
+- **Build it to understand it.** DependenSee's heaps, hash tables and graph searches are written by hand, with no graph library underneath.
 
 ## GitHub activity
 
 <p align="center">
-  <img src="assets/stats.svg" width="49%" alt="Contributions, active days, projects and languages">
-  <img src="assets/languages.svg" width="49%" alt="Most used languages across my repositories">
-</p>
-<p align="center">
-  <img src="assets/snake.svg" width="100%" alt="A snake eating my contribution calendar">
+  <img src="assets/stats.svg" width="49%" alt="Contributions, active days, projects with code and languages used">
+  <img src="assets/languages.svg" width="49%" alt="Share of each language in my public repositories">
 </p>
 
 <p align="center">
-  Have an idea or an internship in mind? <a href="https://hari-vishva-portfolio.netlify.app/#contact">Send me a message</a>.
+  Have an internship, a project or a hard problem in mind? <a href="https://hari-vishva-portfolio.netlify.app/#contact">Send me a message</a>.
 </p>
